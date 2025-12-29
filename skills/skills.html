@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skills | Level XP</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>Skills</h1>
+    <p class="subtitle">Level up your skills. Earn XP.</p>
+
+    <div id="totalSkillsXP" class="btn" style="text-align:center; margin-bottom: 20px;">
+      Total Skills XP: 0
+    </div>
+
+    <div class="card">
+      <input type="text" id="skillName" class="btn" placeholder="Skill name (e.g. Coding)" />
+      <input type="number" id="skillXP" class="btn" placeholder="XP earned" />
+
+      <button class="btn" onclick="addSkill()">+ Add Skill</button>
+      <div id="skillsList"></div>
+      <a href="../index.html" class="btn">← Back</a>
+    </div>
+  </div>
+
+  <script src="skills.js"></script>
+</body>
+</html>

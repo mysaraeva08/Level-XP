@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Workout | Level XP</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>Workout</h1>
+    <p class="subtitle">Log your movement. Earn your XP.</p>
+
+     <div id="totalXP" class="btn" style="text-align:center; margin-bottom: 20px;">
+    Total XP: 0
+  </div>
+
+<div class="card">
+
+  <input type="date" id="date" class="btn" />
+
+  <input type="text" id="type" class="btn"
+    placeholder="Workout type (e.g. Cardio)" />
+
+  <input type="number" id="duration" class="btn"
+    placeholder="Duration (minutes)" />
+
+  <button class="btn" onclick="addWorkout()">+ Add Workout</button>
+
+  <div id="workoutList"></div>
+
+  <a href="../index.html" class="btn">← Back</a>
+</div>
+
+<script src="workout.js"></script>
+
+</body>
+</html>
